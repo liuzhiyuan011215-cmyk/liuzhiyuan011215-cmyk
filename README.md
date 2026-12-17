@@ -14,7 +14,7 @@
 | **다국어 알고리즘 & 데이터 처리** | [CardMaker](https://github.com/liuzhiyuan011215-cmyk/CardMaker) (중·한 혼용 열 투영 분할 OCR `rapid_fusion.py`, 언어별 레이아웃 복원 `layout.py`), [knut-campus-guide](https://github.com/liuzhiyuan011215-cmyk/knut-campus-guide) (250건 → 178곳 정제) |
 | **독립 검증 & 테스트로 품질 보증** | [CardMaker](https://github.com/liuzhiyuan011215-cmyk/CardMaker) (**pytest 238개** · 4개 사전 독립 대조 · 오프라인 사전 우선으로 API 비용 절감), [report2excel](https://github.com/liuzhiyuan011215-cmyk/report2excel) (합계 재계산 · 단가 ±35% 이상 탐지) |
 | **오픈소스 PR & 팀 협업** | **DouDuo (⭐ 544 Stars · 57 Forks)** [PR #3](https://github.com/81199000/DouDuo/pull/3)·[PR #5](https://github.com/81199000/DouDuo/pull/5) 원작자 메인 병합, [campuse_place PR #2](https://github.com/skyhy0228/campuse_place/pull/2) 팀 프로젝트 기여 |
-| **자동화 & 실전 배포** | [ai-briefing](https://github.com/liuzhiyuan011215-cmyk/ai-briefing) (GitHub Actions 무상태 자동화), 웹 과제 5건 GitHub Pages 배포 |
+| **자동화 & 실전 배포** | [ai-briefing](https://github.com/liuzhiyuan011215-cmyk/ai-briefing) (GitHub Actions 정기 자동화 · 상태 파일 중복 방지), 웹 과제 5건 GitHub Pages 배포 |
 | **실시간 스트리밍 & 데스크톱 앱** | [valorant-translator](https://github.com/liuzhiyuan011215-cmyk/valorant-translator) (실시간 음성 자막 · 무중단 재연결), PySide6 크로스플랫폼(Windows/macOS) |
 
 ## 🛠 기술 스택
