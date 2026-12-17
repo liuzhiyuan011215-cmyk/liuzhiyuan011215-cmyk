@@ -43,41 +43,37 @@
 
 ---
 
-## 📂 프로젝트 목록 (총 12개 · 프로필 저장소 제외 / 전체 공개 13개)
+## 📂 프로젝트 포트폴리오 (총 12개 · 엔지니어링 분야별 정리)
 
-### 1. 캡스톤디자인 (1)
-| 프로젝트 | 내용 | 기술 |
+### 1. 핵심 데스크톱 앱 & 알고리즘 검증 (2)
+| 프로젝트 | 핵심 내용 | 기술 스택 | 구분 |
+|---|---|---|---|
+| [CardMaker](https://github.com/liuzhiyuan011215-cmyk/CardMaker) | PDF 단어장 → 다국어 OCR·레이아웃·4개 사전 독립 검증 Anki 앱 (pytest 238개) | Python, PySide6, RapidOCR, SQLite, pytest | 캡스톤디자인(졸업작품) |
+| [report2excel](https://github.com/liuzhiyuan011215-cmyk/report2excel) | 영업 보고서(사진/PDF) → 수식·합계 재계산·단가 ±35% 경고 Excel 변환 | Python, 멀티모달 LLM, SQLite, openpyxl, PySide6 | 개인 프로젝트 |
+
+### 2. 오픈소스 기여 & 팀 협업 (2 · 원본 출처 및 본인 기여 명확 구분)
+> 원본 코드와 프로젝트는 원작자·팀원의 것이며, 아래에는 **본인이 직접 기여한 부분만** 기재했습니다.
+
+| 프로젝트 | 원본 (규모) | 본인 역할 및 기여 | 구분 |
+|---|---|---|---|
+| [DouDuo](https://github.com/liuzhiyuan011215-cmyk/DouDuo) | [81199000/DouDuo](https://github.com/81199000/DouDuo)<br>(**⭐ 544 Stars · 57 Forks**, iOS 앱) | **원작자 메인 PR 2건 공식 병합** (릴리스 노트 기여자 기재)<br>[#3](https://github.com/81199000/DouDuo/pull/3) v1.3.10: 배속 고정 · 백그라운드 재생 제어<br>[#5](https://github.com/81199000/DouDuo/pull/5) v1.3.13: 배속 무중단 **독립 오디오 엔진**(약 850줄, 리뷰 보류 후 수정·병합) | 오픈소스 기여 |
+| [campuse_place](https://github.com/liuzhiyuan011215-cmyk/campuse_place) | [skyhy0228/campuse_place](https://github.com/skyhy0228/campuse_place)<br>(4인 협업 통합 사이트) | **중국어(유학생) 모드 구축**: 장소 173곳 번역 · 꿀팁 5건 ([knut-campus-guide](https://github.com/liuzhiyuan011215-cmyk/knut-campus-guide) 통합)<br>**확장 PR** [#2](https://github.com/skyhy0228/campuse_place/pull/2): 번역 100% 보완 · 혼밥 필터 · 랜덤 추천 + 테스트<br>※ React/TS 통합 메인 코드는 팀원(`skyhy0228`) 작성 | 팀 프로젝트 |
+
+### 3. 자동화 파이프라인 & 실시간 스트리밍 도구 (2)
+| 프로젝트 | 핵심 내용 | 기술 스택 | 구분 |
+|---|---|---|---|
+| [ai-briefing](https://github.com/liuzhiyuan011215-cmyk/ai-briefing) | 아침 뉴스 3건 요약 → 카카오톡 자동 전송 (상태 파일 중복 방지 · 자동 재시도) | Python, Gemini, GitHub Actions, Kakao API | 개인 프로젝트 |
+| [valorant-translator](https://github.com/liuzhiyuan011215-cmyk/valorant-translator) | 게임 팀원 음성 → 실시간 이중 자막 오버레이 (10분 세션 사전 교체 무중단 재연결) | Python, Gemini Live API, VB-Cable, 오버레이 UI | 개인 프로젝트 |
+
+### 4. 웹 서비스 & 데이터 정제 · 온라인 배포 (6 · GitHub Pages 5건 배포)
+| 프로젝트 | 핵심 내용 | 배포 / 구분 |
 |---|---|---|
-| [CardMaker](https://github.com/liuzhiyuan011215-cmyk/CardMaker) | PDF 단어장 → 다국어 OCR·4개 사전 검증 Anki 카드 | Python, PySide6, RapidOCR, SQLite, pytest |
-
-### 2. 오픈소스 기여 (1 · 타인의 원본 + 본인 PR만 구분 기재)
-> 원본 코드와 프로젝트는 원작자의 것이며, 아래에는 **본인이 기여하고 병합된 PR만** 적었습니다.
-
-| 저장소 | 원본 (규모) | 본인이 한 일 |
-|---|---|---|
-| [DouDuo](https://github.com/liuzhiyuan011215-cmyk/DouDuo) | [81199000/DouDuo](https://github.com/81199000/DouDuo)<br>(**⭐ 544 Stars · 57 Forks**, iOS 앱) | **원작자 저장소에 PR 2건 공식 병합** (릴리스 노트 기여자 기재)<br>[#3](https://github.com/81199000/DouDuo/pull/3) v1.3.10: 배속 고정, 백그라운드 재생·잠금화면 컨트롤, 라이브 선택 목록<br>[#5](https://github.com/81199000/DouDuo/pull/5) v1.3.13: 배속 전환 시 소리 끊김을 해결한 **독립 오디오 엔진**(약 850줄). v1.3.11 리뷰 보류 후 지적 사항 전면 수정 → 병합, 현재까지 메인 코드 사용 중 |
-
-### 3. 팀 프로젝트 (1 · 팀원 작업과 본인 역할 명확 구분)
-| 프로젝트 | 내용 | 본인 역할과 기여 |
-|---|---|---|
-| [campuse_place](https://github.com/liuzhiyuan011215-cmyk/campuse_place)<br>(원본: [skyhy0228/campuse_place](https://github.com/skyhy0228/campuse_place)) | 교통대 맛집·숨은 장소·강의실 통합 사이트 (4인 협업) | **중국어(유학생) 모드 데이터 구축**: 장소 173곳 번역, 유학생 생활 꿀팁 5개, 추천 표시 ([knut-campus-guide](https://github.com/liuzhiyuan011215-cmyk/knut-campus-guide)에서 통합)<br>**기능 추가 PR** [#2](https://github.com/skyhy0228/campuse_place/pull/2): 중국어 번역 100%, 혼밥 가능 필터·배지, 오늘의 랜덤 추천 + 단위 테스트<br>※ React/TS 통합 메인 코드는 팀원(`skyhy0228`)이 작성 |
-
-### 4. 개인 프로젝트 (4)
-| 프로젝트 | 내용 | 기술 |
-|---|---|---|
-| [report2excel](https://github.com/liuzhiyuan011215-cmyk/report2excel) | 가게 영업 보고서(사진/PDF) → 수식·자동 재계산·단가 ±35% 검증 Excel | Python, 멀티모달 LLM, SQLite, openpyxl, PySide6 |
-| [ai-briefing](https://github.com/liuzhiyuan011215-cmyk/ai-briefing) | 매일 아침 뉴스 3건 요약 → 카카오톡 자동 전송 (중복 방지·자동 재시도) | Python, Gemini, GitHub Actions, Kakao API |
-| [valorant-translator](https://github.com/liuzhiyuan011215-cmyk/valorant-translator) | 게임 팀원 음성 → 실시간 이중 자막, F8 음성 번역 오버레이 (무중단 재연결) | Python, Gemini Live API, VB-Cable, 오버레이 UI |
-| [hacktoberfest-pomodoro](https://github.com/liuzhiyuan011215-cmyk/hacktoberfest-pomodoro) | 뽀모도로 타이머 + 할 일 관리 (MLH Global Hack Week 참가작) | HTML, CSS, JavaScript |
-
-### 5. 수업 과제 결과물 및 웹 배포 (5)
-| 프로젝트 | 과제 | 배포 |
-|---|---|---|
-| [knut-campus-guide](https://github.com/liuzhiyuan011215-cmyk/knut-campus-guide) | 데이터 정제 및 웹 구현 — 250건 정규화 → 178곳, 한/중 전환 | [사이트](https://liuzhiyuan011215-cmyk.github.io/knut-campus-guide/) |
-| [library-loan](https://github.com/liuzhiyuan011215-cmyk/library-loan) | 실기 과제 — 도서관 대출·연체 규칙 시스템 (Python + 웹) | [사이트](https://liuzhiyuan011215-cmyk.github.io/library-loan/) |
-| [room-booking](https://github.com/liuzhiyuan011215-cmyk/room-booking) | 실기 과제 — 강의실 예약·시간표 충돌 검사 시스템 (Python + 웹) | [사이트](https://liuzhiyuan011215-cmyk.github.io/room-booking/) |
-| [ai-portfolio](https://github.com/liuzhiyuan011215-cmyk/ai-portfolio) | 단일 페이지 웹 포트폴리오 (JSON 기반 확장 구조) | [사이트](https://liuzhiyuan011215-cmyk.github.io/ai-portfolio/) |
-| [dino-game](https://github.com/liuzhiyuan011215-cmyk/dino-game) | GitHub Pages 정적 웹 배포 실습 — 달리기 웹 게임 | [사이트](https://liuzhiyuan011215-cmyk.github.io/dino-game/) |
+| [knut-campus-guide](https://github.com/liuzhiyuan011215-cmyk/knut-campus-guide) | 캠퍼스 데이터 250건 정규화 → 178곳 정리, 한/중 전환 웹 가이드 | [라이브 사이트](https://liuzhiyuan011215-cmyk.github.io/knut-campus-guide/) · 실무 과제 |
+| [ai-portfolio](https://github.com/liuzhiyuan011215-cmyk/ai-portfolio) | JSON 기반 확장형 단일 페이지 웹 포트폴리오 | [라이브 사이트](https://liuzhiyuan011215-cmyk.github.io/ai-portfolio/) · 실무 과제 |
+| [library-loan](https://github.com/liuzhiyuan011215-cmyk/library-loan) | 도서관 대출·반납·연체·정지 규칙 시스템 (Python + 웹) | [라이브 사이트](https://liuzhiyuan011215-cmyk.github.io/library-loan/) · 실기 과제 |
+| [room-booking](https://github.com/liuzhiyuan011215-cmyk/room-booking) | 강의실 예약·취소·시간표 충돌 검사 시스템 (Python + 웹) | [라이브 사이트](https://liuzhiyuan011215-cmyk.github.io/room-booking/) · 실기 과제 |
+| [hacktoberfest-pomodoro](https://github.com/liuzhiyuan011215-cmyk/hacktoberfest-pomodoro) | 오프라인 단일 페이지 뽀모도로 타이머 + 할 일 관리 (MLH Hack Week 참가작) | 개인 프로젝트 |
+| [dino-game](https://github.com/liuzhiyuan011215-cmyk/dino-game) | HTML5 Canvas 기반 달리기 웹 게임 (정적 웹 호스팅 실습) | [라이브 사이트](https://liuzhiyuan011215-cmyk.github.io/dino-game/) · 배포 실습 |
 
 ---
 
